@@ -1,0 +1,94 @@
+	# Modelo para RRT Mínimo
+# No mínimo, o script emite UMA única RRT.
+# area_total_m2 deve ser <= 70.
+
+tipo_rrt=minimo
+area_total_m2=68
+forma_participacao=INDIVIDUAL
+
+contratante_cadastrado_cau=nao
+contratante_cnpj=12.345.678/0001-95
+contratante_nome_razao=EMPRESA DEMONSTRACAO LTDA
+contratante_email=contato@exemplo.com
+contratante_tel=11999999999
+tipo_contratante=Pessoa Jurídica de Direito Privado
+
+
+contratante_cep=01001-000
+contratante_tipo_logradouro=PRACA
+contratante_logradouro=PRACA DA SE
+contratante_numero=100
+contratante_complemento=SALA DEMO
+contratante_bairro=SE
+contratante_cidade=SAO PAULO
+contratante_uf=SP
+contratante_pais=Brasil
+
+obra_cep=01001-000
+obra_tipo_logradouro=PRACA
+obra_logradouro=PRACA DA SE
+obra_numero=100
+obra_complemento=PAVILHAO DEMONSTRACAO
+obra_bairro=SE
+obra_cidade=SAO PAULO
+obra_uf=SP
+obra_pais=Brasil
+obra_telefone=11999999999
+
+tipologia=NAO SE APLICA
+descricao_servico=Exemplo sanitizado de servico tecnico temporario para demonstracao do projeto.
+declaracao_acessibilidade=nao_exigivel
+
+numero_contrato=01
+data_celebracao=01/01/2026
+data_inicio=02/01/2026
+previsao_termino=10/01/2026
+valor_honorarios=130,68
+justificativa_valor=
+arquivo_comprovante_extemporaneo=
+
+projeto=sim
+execucao=sim
+engenharia_seguranca_trabalho=nao
+
+# Projeto
+# 1.1.4 - Projeto de edifício efêmero ou instalações efêmeras
+projeto_1_1_4=sim
+projeto_1_1_4_quantidade=1
+projeto_1_1_4_unidade=UN
+
+# 1.2.5 - Projeto de estruturas mistas
+projeto_1_2_5=nao
+projeto_1_2_5_quantidade=
+projeto_1_2_5_unidade=
+
+# 1.5.5 - Projeto de instalações prediais de prevenção e combate a incêndio
+projeto_1_5_5=nao
+projeto_1_5_5_quantidade=
+projeto_1_5_5_unidade=
+
+# 1.5.7 - Projeto de instalações elétricas prediais de baixa tensão
+projeto_1_5_7=nao
+projeto_1_5_7_quantidade=
+projeto_1_5_7_unidade=
+
+# Execução
+# 2.1.3 - Execução de edifício efêmero ou instalações efêmeras
+execucao_2_1_3=sim
+execucao_2_1_3_quantidade=1
+execucao_2_1_3_unidade=UN
+
+# 2.2.5 - Execução de estruturas mistas
+execucao_2_2_5=nao
+execucao_2_2_5_quantidade=
+execucao_2_2_5_unidade=
+
+# 2.5.5 - Execução de instalações prediais de prevenção e combate a incêndio
+execucao_2_5_5=nao
+execucao_2_5_5_quantidade=
+execucao_2_5_5_unidade=
+
+# 2.5.7 - Execução de instalações elétricas prediais de baixa tensão
+execucao_2_5_7=nao
+execucao_2_5_7_quantidade=
+execucao_2_5_7_unidade=

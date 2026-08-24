@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Segredos e configuracoes locais
+.env
+.env.*
+!.env.example
+*api_key*.json
+*password*.json
+*senha*.json
+config.json
+credentials.json
+*.pem
+*.key
+
+# Builds e runtime portatil
+build/
+dist/
+Sistema/
+ms-playwright/
+*.exe
+*.msi
+*.zip
+
+# Estado local e resultados
+logs/
+Logs/
+saida/
+Saida*/
+entrada de formularios/
+Entrada de Formularios/
+formularios_convertidos/
+historico*/
+Historico*/
+descritivos gerados/
+Descritivos Gerados/
+NR - Saida Certificados/
+Anti-chamas - Saida/
+*.log
+*.sqlite3
+history.sqlite3
+lote_atual.json
+activity_overrides_current.json
+retificacao_pendente.json
+resultado_*.json
+resumo_*.json
+
+# Documentos de clientes e artefatos binarios
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.xlsm
+*.jpg
+*.jpeg
+*.webp
+
+# Imagens publicas permitidas
+!assets/*.png
+!docs/images/*.png
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+

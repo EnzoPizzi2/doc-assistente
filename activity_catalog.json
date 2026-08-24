@@ -1,0 +1,744 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-01 19:52:07",
+  "source": "html_debug_inicial",
+  "project": [
+    {
+      "code": "1.1.1",
+      "label": "Levantamento arquitetônico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.2",
+      "label": "Projeto arquitetônico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.3",
+      "label": "Projeto arquitetônico de reforma",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.4",
+      "label": "Projeto de edifício efêmero ou instalações efêmeras",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.5",
+      "label": "Projeto de monumento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.6",
+      "label": "Projeto de adequação de acessibilidade",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.1.7",
+      "label": "As built",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.1",
+      "label": "Projeto de estrutura de madeira",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.2",
+      "label": "Projeto de estrutura de concreto",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.3",
+      "label": "Projeto de estrutura pré-fabricada",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.4",
+      "label": "Projeto de estrutura metálica",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.5",
+      "label": "Projeto de estruturas mistas",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.2.6",
+      "label": "Projeto de outras estruturas",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.1",
+      "label": "Projeto de adequação ergonômica",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.2",
+      "label": "Projeto de luminotecnia",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.3",
+      "label": "Projeto de condicionamento acústico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.4",
+      "label": "Projeto de sonorização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.5",
+      "label": "Projeto de ventilação, exaustão e climatização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.3.6",
+      "label": "Projeto de certificação ambiental",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.4.1",
+      "label": "Projeto de arquitetura de interiores",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.4.2",
+      "label": "Projeto de reforma de interiores",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.4.3",
+      "label": "Projeto de mobiliário",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.1",
+      "label": "Projeto de instalações hidrossanitárias prediais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.2",
+      "label": "Projeto de instalações prediais de águas pluviais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.3",
+      "label": "Projeto de instalações prediais de gás canalizado",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.4",
+      "label": "Projeto de instalações prediais de gases medicinais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.5",
+      "label": "Projeto de instalações prediais de prevenção e combate a incêndio",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.6",
+      "label": "Projeto de sistemas prediais de proteção contra incêndios e catástrofes",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.7",
+      "label": "Projeto de instalações elétricas prediais de baixa tensão",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.8",
+      "label": "Projeto de instalações telefônicas prediais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.9",
+      "label": "Projeto de instalações prediais de TV",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.10",
+      "label": "Projeto de comunicação visual para edificações",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.5.11",
+      "label": "Projeto de cabeamento estruturado, automação e lógica em edifícios",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.6.1",
+      "label": "Levantamento paisagístico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.6.2",
+      "label": "Prospecção e inventário",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.6.3",
+      "label": "Projeto de arquitetura paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.6.4",
+      "label": "Projeto de recuperação paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.6.5",
+      "label": "Plano de manejo e conservação paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.1",
+      "label": "Memorial descritivo",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.2",
+      "label": "Caderno de especificações ou de encargos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.3",
+      "label": "Orçamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.4",
+      "label": "Cronograma",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.5",
+      "label": "Estudo de viabilidade econômico-financeira",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.7.6",
+      "label": "Avaliação pós-ocupação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.1",
+      "label": "Levantamento cadastral",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.2",
+      "label": "Inventário urbano",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.3",
+      "label": "Projeto urbanístico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.4",
+      "label": "Projeto de parcelamento do solo mediante loteamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.5",
+      "label": "Projeto de parcelamento do solo mediante desmembramento ou remembramento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.6",
+      "label": "Projeto de regularização fundiária",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.7",
+      "label": "Projeto de sistema viário e acessibilidade",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.8",
+      "label": "Projeto especializado de tráfego e trânsito de veículos e sistemas de estacionamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.8.9",
+      "label": "Projeto de mobiliário urbano",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.9.1",
+      "label": "Projeto de movimentação de terra, drenagem e pavimentação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.9.2",
+      "label": "Projeto de sistema de iluminação pública",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.9.3",
+      "label": "Projeto de comunicação visual urbanística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.9.4",
+      "label": "Projeto de sinalização viária",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.9.5",
+      "label": "Projeto de sistema de coleta de resíduos sólidos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.10.1",
+      "label": "Memorial descritivo",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.10.2",
+      "label": "Caderno de especificações ou de encargos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.10.3",
+      "label": "Orçamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.10.4",
+      "label": "Cronograma",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.10.5",
+      "label": "Estudo de viabilidade econômico-financeira",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.1",
+      "label": "Registro da evolução do edifício",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.2",
+      "label": "Avaliação do estado de conservação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.3",
+      "label": "Projeto de consolidação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.4",
+      "label": "Projeto de estabilização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.5",
+      "label": "Projeto de requalificação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.6",
+      "label": "Projeto de conversão funcional",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.7",
+      "label": "Projeto de restauração",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.1.8",
+      "label": "Plano de conservação preventiva",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.1",
+      "label": "Levantamento físico, socioeconômico e cultural",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.2",
+      "label": "Registro da evolução urbana",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.3",
+      "label": "Inventário patrimonial",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.4",
+      "label": "Projeto urbanístico setorial",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.5",
+      "label": "Projeto de requalificação de espaços públicos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.6",
+      "label": "Projeto de requalificação habitacional",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.7",
+      "label": "Projeto de reciclagem da infraestrutura",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.8",
+      "label": "Plano de preservação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.2.9",
+      "label": "Plano de gestão patrimonial",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.3.1",
+      "label": "Prospecção e inventário",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.3.2",
+      "label": "Registro da evolução do sítio",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.3.3",
+      "label": "Projeto de restauração paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.3.4",
+      "label": "Projeto de requalificação paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "1.11.3.5",
+      "label": "Plano de manejo e conservação",
+      "default_unit": "m²"
+    }
+  ],
+  "execution": [
+    {
+      "code": "2.1.1",
+      "label": "Execução de obra",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.1.2",
+      "label": "Execução de reforma de edificação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.1.3",
+      "label": "Execução de edifício efêmero ou instalações efêmeras",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.1.4",
+      "label": "Execução de monumento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.1.5",
+      "label": "Execução de adequação de acessibilidade",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.1",
+      "label": "Execução de estrutura de madeira",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.2",
+      "label": "Execução de estrutura de concreto",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.3",
+      "label": "Execução de estrutura pré-fabricada",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.4",
+      "label": "Execução de estrutura metálica",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.5",
+      "label": "Execução de estruturas mistas",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.2.6",
+      "label": "Execução de outras estruturas",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.3.1",
+      "label": "Execução de adequação ergonômica",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.3.2",
+      "label": "Execução de instalações de luminotecnia",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.3.3",
+      "label": "Execução de instalações de condicionamento acústico",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.3.4",
+      "label": "Execução de instalações de sonorização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.3.5",
+      "label": "Execução de instalações de ventilação, exaustão e climatização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.4.1",
+      "label": "Execução de obra de interiores",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.4.2",
+      "label": "Execução de reforma de interiores",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.4.3",
+      "label": "Execução de mobiliário",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.1",
+      "label": "Execução de instalações hidrossanitárias prediais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.2",
+      "label": "Execução de instalações prediais de águas pluviais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.3",
+      "label": "Execução de instalações prediais de gás canalizado",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.4",
+      "label": "Execução de instalações prediais de gases medicinais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.5",
+      "label": "Execução de instalações prediais de prevenção e combate a incêndio",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.6",
+      "label": "Execução de sistemas prediais de proteção contra incêndios e catástrofes",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.7",
+      "label": "Execução de instalações elétricas prediais de baixa tensão",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.8",
+      "label": "Execução de instalações telefônicas prediais",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.9",
+      "label": "Execução de instalações prediais de TV",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.10",
+      "label": "Execução de comunicação visual para edificações",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.5.11",
+      "label": "Execução de cabeamento estruturado, automação e lógica em edifícios",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.6.1",
+      "label": "Execução de obra de arquitetura paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.6.2",
+      "label": "Execução de recuperação paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.6.3",
+      "label": "Implementação de plano de manejo e conservação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.1",
+      "label": "Execução de obra urbanística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.2",
+      "label": "Execução de obra de parcelamento do solo mediante loteamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.3",
+      "label": "Execução de obra de parcelamento do solo mediante desmembramento ou remembramento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.4",
+      "label": "Implantação de sistema especializado de tráfego e trânsito de veículos e sistemas de estacionamento",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.5",
+      "label": "Execução de sistema viário e acessibilidade",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.7.6",
+      "label": "Execução de mobiliário urbano",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.8.1",
+      "label": "Execução de terraplenagem, drenagem e pavimentação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.8.2",
+      "label": "Execução de sistema de iluminação pública",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.8.3",
+      "label": "Execução de comunicação visual urbanística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.8.4",
+      "label": "Execução de obra de sinalização viária",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.8.5",
+      "label": "Implantação de sistema de coleta de resíduos sólidos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.1",
+      "label": "Execução de obra de preservação do patrimônio edificado",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.2",
+      "label": "Execução de obra de consolidação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.3",
+      "label": "Execução de obra de estabilização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.4",
+      "label": "Execução de obra de reutilização",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.5",
+      "label": "Execução de obra de requalificação",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.6",
+      "label": "Execução de obra de conversão funcional",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.7",
+      "label": "Execução de obra de restauração",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.1.8",
+      "label": "Execução de obra de conservação preventiva",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.2.1",
+      "label": "Execução de obra urbanística setorial",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.2.2",
+      "label": "Execução de obra de requalificação de espaços públicos",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.2.3",
+      "label": "Execução de obra de requalificação habitacional",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.2.4",
+      "label": "Execução de obra de reciclagem da infraestrutura",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.3.1",
+      "label": "Execução de obra de restauração paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.3.2",
+      "label": "Execução de requalificação paisagística",
+      "default_unit": "m²"
+    },
+    {
+      "code": "2.9.3.3",
+      "label": "Implementação de plano de manejo e conservação",
+      "default_unit": "m²"
+    }
+  ],
+  "units": [
+    "m²",
+    "UN",
+    "m",
+    "m³",
+    "km",
+    "km²",
+    "ha",
+    "h",
+    "d",
+    "kg",
+    "t",
+    "l",
+    "kVA"
+  ]
+}

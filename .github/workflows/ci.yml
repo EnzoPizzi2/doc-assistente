@@ -1,0 +1,27 @@
+name: Verificacoes
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compilar codigo
+        run: python -m compileall -q .
+
+      - name: Executar testes
+        run: python -m unittest discover -s tests -v
+
+      - name: Auditar copia publica
+        run: python tools/check_public_repo.py
+
